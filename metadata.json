@@ -1,0 +1,5 @@
+{
+  "name": "Lead Detector - No Website",
+  "description": "An application to identify companies without a website from a CSV list, and to send them personalized contact emails.",
+  "requestFramePermissions": []
+}
